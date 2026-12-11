@@ -1,0 +1,22 @@
+[project]
+name = "ai-platform-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Inon Liran", email = "inonli@hotmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.20.0",
+    "openai>=3.66.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+ai-platform-course = "ai_platform_course:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
